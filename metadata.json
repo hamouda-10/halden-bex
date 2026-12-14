@@ -1,0 +1,8 @@
+{
+  "name": "هالدين بيكس — مساكن ومتجر القمم الجبلية",
+  "description": "رحلة معمارية تفاعلية في برج هالدين بيكس مع متجر فاخر للأثاث والإضاءة وتجهيزات الشاليهات الجبلية بأسعار الجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
